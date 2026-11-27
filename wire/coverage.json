@@ -1,0 +1,33 @@
+[
+  {
+    "key": "witness-coverage",
+    "value": {
+      "agency": "guide-coop",
+      "old": "coop-prefix",
+      "branches": [
+        "coop-round-a",
+        "coop-round-b"
+      ],
+      "unaffected": [
+        "C-55"
+      ],
+      "observed_at": 553
+    },
+    "signature": "FY/08WZa7cun0fwErMo05A0MO08GCzoRlfgiI3N3lwBlnz/Tjzcy7mXdcf2goPnzLPz8q4SYGX3ALDupqhK/Cw=="
+  },
+  {
+    "key": "review-office",
+    "value": {
+      "agency": "guide-coop",
+      "supersedes": [
+        "coop-round-a",
+        "coop-round-b"
+      ],
+      "checkpoint": "coop-repair",
+      "subject": "g92",
+      "credential": "C-93",
+      "reviewed_at": 607
+    },
+    "signature": "jv7rJhX0y7GGZPi/kd3ynO7XheUuw02p8xRRqajrxwUHJJlHf7XD4HKaY+uZ1F0QMyy0eVVHN5Hgv7sTvU13Ag=="
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "A-1",
+    "venue": "V-1",
+    "person": "P-2",
+    "credential": "C-92",
+    "requested": 527,
+    "happened": 531,
+    "checkpoint": "coop-round-a"
+  },
+  {
+    "id": "A-2",
+    "venue": "V-2",
+    "person": "P-1",
+    "credential": "C-55",
+    "requested": 555,
+    "happened": null,
+    "checkpoint": "coop-prefix"
+  },
+  {
+    "id": "A-3",
+    "venue": "V-1",
+    "person": "P-3",
+    "credential": "C-31",
+    "requested": 565,
+    "happened": null,
+    "checkpoint": "park-1"
+  }
+]

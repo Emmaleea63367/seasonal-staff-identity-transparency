@@ -1,0 +1,85 @@
+[
+  {
+    "checkpoint": "coop-prefix",
+    "index": 0,
+    "leaf": {
+      "agency": "guide-coop",
+      "subject": "g55",
+      "credential": "C-55",
+      "epoch": 4,
+      "state": "active"
+    },
+    "path": [
+      "92be453368440994983cd9ea377c483f24025d21fc57d65d012bbb3d68d9433b"
+    ]
+  },
+  {
+    "checkpoint": "coop-prefix",
+    "index": 1,
+    "leaf": {
+      "agency": "guide-coop",
+      "subject": "g92",
+      "credential": "C-92",
+      "epoch": 1,
+      "state": "active"
+    },
+    "path": [
+      "6398f96af4a7977ef712cc44deb835f01f71891f3c90b802f7bce654b38d26e2"
+    ]
+  },
+  {
+    "checkpoint": "coop-round-a",
+    "index": 2,
+    "leaf": {
+      "agency": "guide-coop",
+      "subject": "g92",
+      "credential": "C-92",
+      "epoch": 2,
+      "state": "active"
+    },
+    "path": [
+      "e222ef9fba88a863a76b746eadc08c589da4604c7a211754a4281f66299958bb"
+    ]
+  },
+  {
+    "checkpoint": "coop-round-b",
+    "index": 2,
+    "leaf": {
+      "agency": "guide-coop",
+      "subject": "g92",
+      "credential": "C-92",
+      "epoch": 2,
+      "state": "disabled"
+    },
+    "path": [
+      "e222ef9fba88a863a76b746eadc08c589da4604c7a211754a4281f66299958bb"
+    ]
+  },
+  {
+    "checkpoint": "park-1",
+    "index": 0,
+    "leaf": {
+      "agency": "park-group",
+      "subject": "b31",
+      "credential": "C-31",
+      "epoch": 1,
+      "state": "active"
+    },
+    "path": []
+  },
+  {
+    "checkpoint": "coop-repair",
+    "index": 3,
+    "leaf": {
+      "agency": "guide-coop",
+      "subject": "g92",
+      "credential": "C-93",
+      "epoch": 3,
+      "state": "active"
+    },
+    "path": [
+      "02c2f4c95dc2a3aae3324ee104bdf92cfe47f34cc56ad955ec601502f63e4aa6",
+      "e222ef9fba88a863a76b746eadc08c589da4604c7a211754a4281f66299958bb"
+    ]
+  }
+]

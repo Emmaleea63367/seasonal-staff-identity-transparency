@@ -1,0 +1,38 @@
+[
+  {
+    "id": "VOBS-1",
+    "venue": "V-1",
+    "checkpoint": "coop-prefix",
+    "knowledge_time": 500
+  },
+  {
+    "id": "VOBS-2",
+    "venue": "V-2",
+    "checkpoint": "coop-prefix",
+    "knowledge_time": 500
+  },
+  {
+    "id": "VOBS-3",
+    "venue": "V-1",
+    "checkpoint": "coop-round-a",
+    "knowledge_time": 525
+  },
+  {
+    "id": "VOBS-4",
+    "venue": "V-2",
+    "checkpoint": "coop-round-b",
+    "knowledge_time": 549
+  },
+  {
+    "id": "VOBS-5",
+    "venue": "V-1",
+    "checkpoint": "coop-round-b",
+    "knowledge_time": 551
+  },
+  {
+    "id": "VOBS-6",
+    "venue": "V-1",
+    "checkpoint": "park-1",
+    "knowledge_time": 540
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "checkpoint": {
+      "key": "guide-directory",
+      "value": {
+        "id": "coop-prefix",
+        "agency": "guide-coop",
+        "size": 2,
+        "root": "e222ef9fba88a863a76b746eadc08c589da4604c7a211754a4281f66299958bb",
+        "published": 500
+      },
+      "signature": "oo/DxlRq58ycPylt2eh3sM/TuPLV1WkkJCvSF82EtZDXk6kvvUyUTEwUN8bf8hi46Urh5fXdRH+eiCDIxClHCQ=="
+    },
+    "observation": {
+      "key": "witness-east",
+      "value": {
+        "witnessed": {
+          "id": "coop-prefix",
+          "agency": "guide-coop",
+          "size": 2,
+          "root": "e222ef9fba88a863a76b746eadc08c589da4604c7a211754a4281f66299958bb",
+          "published": 500
+        },
+        "at": 501
+      },
+      "signature": "qIjxrqxvM3zhqBWukPBGUvQ+Tdo6CNVMLNfpDUvSWJoL/ZsaA0u3ZqnxpWLcuTAiu+U9tSTgujVDMpzKJOz/Aw=="
+    }
+  },
+  {
+    "checkpoint": {
+      "key": "guide-directory",
+      "value": {
+        "id": "coop-round-a",
+        "agency": "guide-coop",
+        "size": 3,
+        "root": "f39b597f12101819f050747838e34952cbf5291aeeb64cd9754ef799b2eaa63b",
+        "published": 524
+      },
+      "signature": "sYVcxpfhwCNVTbxc4Z0CyXqcGLp0LxiPgGZ0QY2D7EeHJLcN9Bp5Hn1hZ8Kt0gtC0RSVa+R3P/MoTDMy55z0AA=="
+    },
+    "observation": {
+      "key": "witness-east",
+      "value": {
+        "witnessed": {
+          "id": "coop-round-a",
+          "agency": "guide-coop",
+          "size": 3,
+          "root": "f39b597f12101819f050747838e34952cbf5291aeeb64cd9754ef799b2eaa63b",
+          "published": 524
+        },
+        "at": 525
+      },
+      "signature": "RYDHybPURFrWZgkYeNFF8vJCMGlwWemqQ3SSNhr91iR5V1MsHK4+dpQS64Ql+w6Cw5pf9SMFdEzE3Lab/cz9Cw=="
+    }
+  },
+  {
+    "checkpoint": {
+      "key": "guide-directory",
+      "value": {
+        "id": "coop-round-b",
+        "agency": "guide-coop",
+        "size": 3,
+        "root": "7f4abf886deb087b3be19405cff3f215c9f4ae331d7c03da595c1d914cc58a16",
+        "published": 540
+      },
+      "signature": "HsGkavqKL3QpZy/PwP2eE3rn7st+kBn6gTLcVh2hDFjP5UnmN7tvzPVpBmYya9s+eZXnmYBYgnI+8AyuA09yAw=="
+    },
+    "observation": {
+      "key": "witness-west",
+      "value": {
+        "witnessed": {
+          "id": "coop-round-b",
+          "agency": "guide-coop",
+          "size": 3,
+          "root": "7f4abf886deb087b3be19405cff3f215c9f4ae331d7c03da595c1d914cc58a16",
+          "published": 540
+        },
+        "at": 541
+      },
+      "signature": "dFbUeS11HFFudKXHH/4xLT9NtOD/V0l5x0gWwJwPzz+XAKuWYGZLK/Tkdurr76hnfTtJU/nPiL5QCosN6OMDCA=="
+    }
+  },
+  {
+    "checkpoint": {
+      "key": "park-directory",
+      "value": {
+        "id": "park-1",
+        "agency": "park-group",
+        "size": 1,
+        "root": "e1a49ccc0a1db5d9ddf2d65aa801e661f52d50d68e98124e5ce02c1f15cb7467",
+        "published": 520
+      },
+      "signature": "4OCfN6kuBxoXyTxKPhrx8GqfafzIfTWqZluvIByFUb+4/xDi4XJrApXTX8A+y2f/25wmGGWTfcvdMm9ClraiAA=="
+    },
+    "observation": {
+      "key": "witness-east",
+      "value": {
+        "witnessed": {
+          "id": "park-1",
+          "agency": "park-group",
+          "size": 1,
+          "root": "e1a49ccc0a1db5d9ddf2d65aa801e661f52d50d68e98124e5ce02c1f15cb7467",
+          "published": 520
+        },
+        "at": 521
+      },
+      "signature": "4EVIxm2FxwncvZP4rKkcHZcNLdvxI4fvPMmFrBqpRrR4joACRIQlf89C+kHsG2HoS36Ei+jDluWKayxBoIfYBA=="
+    }
+  },
+  {
+    "checkpoint": {
+      "key": "guide-directory",
+      "value": {
+        "id": "coop-repair",
+        "agency": "guide-coop",
+        "size": 4,
+        "root": "e40340f57332494f8784aa7702a833596c07644ac0e8b669ac0572f80958703d",
+        "published": 600
+      },
+      "signature": "MyYm3sYLJQ+vdL505KCGZ81IFtnqBCiDjfbaHl7nqTY2meuF+ofZp5yKZ93Sux3FH+CDCfZRLuX74lDMq1PsDg=="
+    },
+    "observation": {
+      "key": "review-office",
+      "value": {
+        "witnessed": {
+          "id": "coop-repair",
+          "agency": "guide-coop",
+          "size": 4,
+          "root": "e40340f57332494f8784aa7702a833596c07644ac0e8b669ac0572f80958703d",
+          "published": 600
+        },
+        "at": 601
+      },
+      "signature": "pQrKhUBEir4vT0TZZM21JvjabLlJRoTOKwAAQJTwbrMQOnPauy6ozfs7t27HQJmiXcM0T0A8pQKUX2vbLaxiCw=="
+    }
+  }
+]

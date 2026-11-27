@@ -1,0 +1,46 @@
+{
+  "personnel": {
+    "fields": [
+      "id",
+      "agency",
+      "subject",
+      "credential",
+      "shift"
+    ],
+    "references": {}
+  },
+  "venues": {
+    "fields": [
+      "id",
+      "agency",
+      "admission"
+    ],
+    "references": {}
+  },
+  "observations": {
+    "fields": [
+      "id",
+      "venue",
+      "checkpoint",
+      "knowledge_time"
+    ],
+    "references": {
+      "venue": "venues"
+    }
+  },
+  "admissions": {
+    "fields": [
+      "id",
+      "venue",
+      "person",
+      "credential",
+      "requested",
+      "happened",
+      "checkpoint"
+    ],
+    "references": {
+      "venue": "venues",
+      "person": "personnel"
+    }
+  }
+}

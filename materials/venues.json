@@ -1,0 +1,17 @@
+[
+  {
+    "id": "V-1",
+    "agency": [
+      "guide-coop",
+      "park-group"
+    ],
+    "admission": "east"
+  },
+  {
+    "id": "V-2",
+    "agency": [
+      "guide-coop"
+    ],
+    "admission": "west"
+  }
+]

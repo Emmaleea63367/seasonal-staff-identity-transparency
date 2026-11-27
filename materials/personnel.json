@@ -1,0 +1,23 @@
+[
+  {
+    "id": "P-1",
+    "agency": "guide-coop",
+    "subject": "g55",
+    "credential": "C-55",
+    "shift": "morning"
+  },
+  {
+    "id": "P-2",
+    "agency": "guide-coop",
+    "subject": "g92",
+    "credential": "C-92",
+    "shift": "morning"
+  },
+  {
+    "id": "P-3",
+    "agency": "park-group",
+    "subject": "b31",
+    "credential": "C-31",
+    "shift": "morning"
+  }
+]
